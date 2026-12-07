@@ -1,3 +1,4 @@
+
 # Python
 __pycache__/
 *.py[cod]
@@ -8,12 +9,24 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# Local environment and editor files
+# Environment and editor files
 .env
+.env.*
+!.env.example
 .vscode/
 
-# Generated data and reports
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated / processed datasets
 data/processed/*
 !data/processed/.gitkeep
+
+# Reports and generated visuals
 reports/*
 !reports/.gitkeep
+
+# Power BI temporary and backup files
+*.pbix~
+*.pbit~
