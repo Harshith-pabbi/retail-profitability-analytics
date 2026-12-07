@@ -1,0 +1,1 @@
+-- Add the ecommerce database schema here.

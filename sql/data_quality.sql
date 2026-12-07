@@ -1,0 +1,1 @@
+-- Add data quality checks for the ecommerce tables here.

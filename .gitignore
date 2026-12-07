@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environment and editor files
+.env
+.vscode/
+
+# Generated data and reports
+data/processed/*
+!data/processed/.gitkeep
+reports/*
+!reports/.gitkeep
